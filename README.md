@@ -126,14 +126,6 @@ Anthropic-AI-Certifications-and-Learning/
 │   ├── 06-Claude-Platform-101/
 │   └── 07-AI-Fluency-for-Builders/
 │
-├── learning-notes/
-│   ├── AI-Fundamentals.md
-│   ├── Agent-Skills.md
-│   ├── Model-Context-Protocol.md
-│   ├── Claude-Code.md
-│   ├── Claude-Platform.md
-│   └── AI-Fluency.md
-│
 │
 ├── projects/
 ├── resources/
