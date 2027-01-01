@@ -54,11 +54,6 @@ This repository serves as a centralized record of my:
 
 Successfully completed the AI Capabilities and Limitations course, marking the beginning of my structured learning journey with Anthropic.
 
-**Credential Verification:**  
-[Verify Claude Academy Badge](https://academy.claude.com/verify/166475fdc03e937ffbdc2da8ef18e302)
-
-**Certificate:** [View Completion Badge](certificates/AI-Capabilities-and-Limitations.pdf)
-
 ---
 
 ## Currently Enrolled Courses
@@ -115,10 +110,10 @@ The repository focuses on developing knowledge across the following areas:
 ## Repository Structure
 
 ```text
-Claude-Academy-Learning-Journey/
+Anthropic-AI-Certifications-and-Learning/
 │
 ├── README.md
-├── certificates/
+├── Badges/
 │   ├── README.md
 │   └── AI-Capabilities-and-Limitations.pdf
 │
@@ -139,8 +134,6 @@ Claude-Academy-Learning-Journey/
 │   ├── Claude-Platform.md
 │   └── AI-Fluency.md
 │
-├── hands-on-practice/
-│   └── experiments/
 │
 ├── projects/
 ├── resources/
